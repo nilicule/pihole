@@ -1,0 +1,25 @@
+# Videoland
+cdns.gigya.com
+cdns.eu1.gigya.com
+accounts.eu1.gigya.com
+gscounters.eu1.gigya.com
+
+# RTL Nieuws
+gigya.com
+crwdcntrl.net
+ad.crwdcntrl.net
+bcp.crwdcntrl.net
+www.googletagmanager.com
+googletagmanager.com
+
+# Nu.nl
+cts.snmmd.nl
+sss.snmmd.nl
+consent.snmmd.nl
+jwplatform.com
+
+# Office 365
+mobile.pipe.aria.microsoft.com
+
+# NPO
+b.scorecardresearch.com
