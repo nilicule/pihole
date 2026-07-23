@@ -1,0 +1,6 @@
+# https://blog.includesecurity.com/2026/06/the-smart-tv-in-your-livingroom-is-a-node-in-the-aiscraping-economy/
+proxyjs.brdtnet.com
+proxyjs.luminatinet.com
+proxyjs.bright-sdk.com
+clientsdk.bright-sdk.com
+clientsdk.brdtnet.com
